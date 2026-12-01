@@ -8,8 +8,6 @@ Interested in algorithms, mathematics, problem-solving, artificial intelligence,
 
 Currently exploring Competitive programming and Scientific Computing with Mathematics and Physics.
 
-- Codeforces: [esotericmarwan](https://codeforces.com/profile/esotericmarwan)
-
 ---
 
 ## Tech Stack
@@ -33,4 +31,15 @@ Currently exploring Competitive programming and Scientific Computing with Mathem
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+</p>
+
+## Competitive Programming & Problem Solving
+
+<p>
+  <a href="https://codeforces.com/profile/esotericmarwan">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+  </a>
+  <a href="https://leetcode.com/u/esotericmarwan/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
 </p>
