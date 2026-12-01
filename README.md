@@ -8,6 +8,8 @@ Interested in algorithms, mathematics, problem-solving, artificial intelligence,
 
 Currently exploring Competitive programming and Scientific Computing with Mathematics and Physics.
 
+Aspiring to contribute to scientific research and computer science 
+
 ---
 
 ## Tech Stack
